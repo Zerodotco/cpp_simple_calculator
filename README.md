@@ -1,14 +1,14 @@
-# C++ Simple Calculator
+# C++ Simple Calculator 
 
 A beginner-friendly, menu-driven calculator written in C++. It performs basic arithmetic operations and practices fundamental C++ concepts.
 
 ## Features
 
-- Addition
-- Subtraction
-- Multiplication
-- Division
-- Handles division by zero
+- Addition(+)
+- Subtraction(-)
+- Multiplication(*)
+- Division(/)
+- Handles division by zero(/!=0)
 - Repeats until the user chooses Exit
 
 ## Concepts Practiced
